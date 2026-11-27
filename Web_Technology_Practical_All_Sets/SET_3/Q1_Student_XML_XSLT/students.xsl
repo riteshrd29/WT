@@ -10,7 +10,7 @@
 						<th>Course</th>
 						<th>Marks</th></tr>
 					<xsl:for-each select="students/student">
-						<tr><td><xsl:value-of select="roll"</td>
+						<tr><td><xsl:value-of select="roll"/></td>
 							<td><xsl:value-of select="name"/></td>
 							<td><xsl:value-of select="course"/></td>
 							<td><xsl:value-of select="marks"/></td></tr>
