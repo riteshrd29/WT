@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html><body>
+    <input id="name" placeholder="Enter name"><input id="email" placeholder="Enter email">
+    <button onclick="validateForm()">Submit</button>
+    <p id="message"></p>
+    <script>function validateForm() {
+            let n = name.value.trim(), e = email.value.trim();
+            if (!n || !e) message.innerHTML = 'All fields are required';
+            else if (!e.includes('@')) message.innerHTML = 'Invalid email address';
+            else message.innerHTML = 'Welcome ' + n;
+        }</script>
+</body></html>

@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html ng-app="app">
+<head><script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+</head>
+<body ng-controller="ctrl">
+    <h2>Student Marks</h2><input ng-model="search" placeholder="Search">
+    <table border="1">
+        <tr><th>Name</th>
+            <th>Marks</th></tr>
+        <tr ng-repeat="s in students | filter:search">
+            <td>{{s.name}}</td>
+            <td>{{s.marks}}</td></tr>
+    </table>
+    <script>angular.module('app', []).controller('ctrl', function ($scope) { $scope.students = [{ name: 'Ritesh', marks: 85 }, { name: 'Priya', marks: 90 }, { name: 'Amit', marks: 78 }]; });</script>
+</body></html>

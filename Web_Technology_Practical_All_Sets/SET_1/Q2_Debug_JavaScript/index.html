@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <input id="name" placeholder="Enter name"><input id="age" type="number" placeholder="Enter age">
+    <button onclick="greet()">Submit</button>
+    <p id="result"></p>
+    <script>
+    function greet() {
+            let n = document.getElementById('name').value, a = document.getElementById('age').value;
+            if (!n.trim() || a === '') result.innerHTML = 'Please enter all details';
+            else result.innerHTML = 'Welcome ' + n + (Number(a) >= 18 ? '. You are eligible' : '. You are not eligible');
+        }
+    </script>
+</body>
+</html>

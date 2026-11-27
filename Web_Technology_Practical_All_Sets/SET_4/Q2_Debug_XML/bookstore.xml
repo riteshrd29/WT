@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<bookstore>
+    <book>
+        <title>HTML Basics</title>
+        <author>R. Sharma</author>
+        <price>400</price>
+        <genre>Education</genre>
+    </book>
+    <book>
+        <title>PHP Programming</title>
+        <author>A. Patil</author>
+        <price>500</price>
+        <genre>Programming</genre>
+    </book>
+</bookstore>
